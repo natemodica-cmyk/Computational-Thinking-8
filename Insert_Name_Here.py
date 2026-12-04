@@ -1,0 +1,47 @@
+import time
+import random
+
+print("Welcome to (Insert Name Here)!")
+name = input("Input name here: ")
+print("Logging in.")
+time.sleep(1)
+print("Logging in..")
+time.sleep(1)
+print("Logging in...")
+time.sleep(1)
+print("Success!")
+time.sleep(1)
+guide_names = ["Bob", "Jeff", "Stuart", "John", "Jerry", "Robb", "Issac", "Mike", "Hank", "Harry", "Michael", "Smith", "Connor"]
+guide = random.choice(guide_names)
+print(f"{guide}: Hello {name}! My name is {guide}! I will teach you how to play (Insert Name Here)!")
+print(f"{guide}: This is a text based rougelike game! You will have to progress through floors")
+print("to get to the bottom, where you will fight the final boss! You will have to collect loot from chests")
+print("that you will find throughout each floor! When you enter a room, I will tell you what is in it,")
+print("and if there are any trials. Trials are where you can get keys to progress to the next floor!")
+print("In order to progress to the next floor, you must aquire 3 keys from 3 trials.")
+input("Understand? ")
+print(f"{guide}: Good")
+print(f"{guide}: Loading you in now!")
+time.sleep(1)
+print("Spawning in.")
+time.sleep(1)
+print("Spawning in..")
+time.sleep(1)
+print("Spawning in...")
+time.sleep(1)
+print("Spawned!")
+time.sleep(1)
+print(f"{guide}: Welcome to (Insert Name Here)!")
+decend = input(f"{guide}: You are standing on the elevator on the surface. Do you want to decend? ")
+if decend == "yes":
+    print("Decending...")
+    print("")
+    time.sleep(1)
+    print(f"{guide}: You are standing on the elevator on the first level. You can only move north into a room with 1 chest.")
+    move_action = input(f"{guide}: What direction would you like to go? ")
+    if move_action == "n":
+        print("Moving North...")
+        time.sleep(1)
+    else:
+        print("That is a wall.")
+        
