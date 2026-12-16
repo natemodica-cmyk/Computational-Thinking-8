@@ -99,3 +99,15 @@ elif points == 4:
 
 elif points == 5:
     print("Wow! All questions correct! Your a prodigy!")
+    print("BONUS QUESTION!!!")
+    print("Question 5: What is 6x^2-11x-35")
+    print("-3.5")
+    print("2")
+    print("-10")
+    print("")
+    question5 = input("")
+    if question5 == "-3.5" or question5 == "negative three point five":
+        print("You get extra credit!!!")
+        
+    else:
+       print("You got 100%, but failed the bonus question.")
